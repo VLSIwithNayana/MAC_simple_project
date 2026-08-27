@@ -1,0 +1,70 @@
+# vsim -c tb_top -do "run -all; quit" 
+# Start time: 12:31:00 on Aug 27,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# 
+# //  Questa Sim-64
+# //  Version 10.4e win64 Apr  9 2016
+# //
+# //  Copyright 1991-2016 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //  THIS DOCUMENT CONTAINS TRADE SECRETS AND COMMERCIAL OR FINANCIAL
+# //  INFORMATION THAT ARE PRIVILEGED, CONFIDENTIAL, AND EXEMPT FROM
+# //  DISCLOSURE UNDER THE FREEDOM OF INFORMATION ACT, 5 U.S.C. SECTION 552.
+# //  FURTHERMORE, THIS INFORMATION IS PROHIBITED FROM DISCLOSURE UNDER
+# //  THE TRADE SECRETS ACT, 18 U.S.C. SECTION 1905.
+# //
+# Loading sv_std.std
+# Loading work.tb_top_sv_unit(fast)
+# Loading work.tb_top(fast)
+# Loading work.apb_if(fast)
+# run -all
+# PASS: C00 = 345
+# PASS: C01 = 267
+# PASS: C10 = 305
+# PASS: C11 = 127
+# PASS: C00 = 226
+# PASS: C01 = 226
+# PASS: C10 = 76
+# PASS: C11 = 76
+# PASS: C00 = 270
+# PASS: C01 = 97
+# PASS: C10 = 42
+# PASS: C11 = 21
+# PASS: C00 = 99
+# PASS: C01 = 184
+# PASS: C10 = 184
+# PASS: C11 = 297
+# PASS: C00 = 95
+# PASS: C01 = 215
+# PASS: C10 = 176
+# PASS: C11 = 182
+# PASS: C00 = 119
+# PASS: C01 = 121
+# PASS: C10 = 111
+# PASS: C11 = 105
+# PASS: C00 = 140
+# PASS: C01 = 210
+# PASS: C10 = 136
+# PASS: C11 = 292
+# PASS: C00 = 102
+# PASS: C01 = 57
+# PASS: C10 = 64
+# PASS: C11 = 39
+# PASS: C00 = 106
+# PASS: C01 = 139
+# PASS: C10 = 420
+# PASS: C11 = 683
+# PASS: C00 = 144
+# PASS: C01 = 135
+# PASS: C10 = 275
+# PASS: C11 = 153
+# Checks: 40, Errors: 0
+# Verification completed successfully
+# ** Note: $finish    : tb_top.sv(50)
+#    Time: 4835 ns  Iteration: 1  Instance: /tb_top
+# End time: 12:31:02 on Aug 27,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
